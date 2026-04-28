@@ -1,6 +1,6 @@
 # Motion Detection System
 
-A real-time motion detection system built with C++ and Python on a Raspberry Pi. Monitors a webcam feed, automatically records video clips when movement is detected, and emails the footage to a configured recipient.
+A real-time motion detection system built with C++ and Python, developed and tested on a Raspberry Pi. Monitors a webcam feed, automatically records video clips when movement is detected, and emails the footage to a configured recipient.
 
 ## How It Works
 
